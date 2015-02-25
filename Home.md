@@ -65,4 +65,4 @@ We would like to particularly thanks our contributors
 * Davi Garcia Pereira	 https://github.com/davigp
 
 
-[2]: https://www.alfresco.com/cmis/browser?id=workspace://SpacesStore/8e1284fb-26ab-4f91-9666-c24ef915adaf
+[2]: http://dl.alfresco.com/release/mobile/androidsdk-1.4.0/alfresco-android-sdk-1.4.0.zip
