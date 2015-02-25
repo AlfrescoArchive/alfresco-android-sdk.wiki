@@ -2,6 +2,6 @@
 
 **[[Usage]]**
 
-**[[Cookbook]]**
+**[[Extensions]]**
 
 **[[FAQ]]**
