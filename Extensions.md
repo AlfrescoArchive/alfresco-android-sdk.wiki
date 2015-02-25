@@ -1,7 +1,3 @@
-##Session
-TBD
-
-
 ##Extending Android SDK
 
 ###Entry Points
