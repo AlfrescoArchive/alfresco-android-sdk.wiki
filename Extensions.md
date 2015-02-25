@@ -14,8 +14,9 @@
 * AlfrescoSession.AUTHENTICATOR_CLASSNAME
 
 ###Snippet
-```java
 Create an OnPremise Alfresco Session + define a custom ServiceRegistry :
+
+```java
 HashMap<String, Serializable> settings = new HashMap<String, Serializable>(1);
 settings.put(AlfrescoSession.ONPREMISE_SERVICES_CLASSNAME, "custom.package.name.of.your.custom.service.registry.CustomServiceRegistry" );
 RepositorySession session = RepositorySession.connect("http://hostname:port/alfresco", "username", "password", settings);
