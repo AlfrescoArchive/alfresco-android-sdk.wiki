@@ -7,7 +7,9 @@ This SDK provides functionality to connect to both on-premise and Cloud-based se
 
 ## Where can I find it ?
 
-Download [the latest JAR][2] from the developer portal or grab via Gradle:
+Download [the latest jar file][2] or [the latest Zip file with dependencies][1]  
+
+or grab via Gradle:
 ```groovy
 compile 'org.alfresco.mobile.android.sdk:alfresco-mobile-android-client-api:1.4.0'
 ```
@@ -64,5 +66,5 @@ We would like to particularly thanks our contributors
 
 * Davi Garcia Pereira	 https://github.com/davigp
 
-
+[1]:https://artifacts.alfresco.com/nexus/service/local/repositories/releases/content/org/alfresco/mobile/android/sdk/alfresco-mobile-android-client-api/1.4.0/alfresco-mobile-android-client-api-1.4.0.jar
 [2]: http://dl.alfresco.com/release/mobile/androidsdk-1.4.0/alfresco-android-sdk-1.4.0.zip
