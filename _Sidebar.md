@@ -1,4 +1,5 @@
-#### [[Home]]
-#### [[Getting Started]]
-#### [[Usage]]
-#### [[Cookbook]]
+**[[Home]]**
+**[[Getting Started]]**
+**[[Usage]]**
+**[[Cookbook]]**
+**[[FAQ]]**
