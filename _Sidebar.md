@@ -5,5 +5,3 @@
 **[[Usage]]**
 
 **[[Extensions]]**
-
-**[[FAQ]]**
