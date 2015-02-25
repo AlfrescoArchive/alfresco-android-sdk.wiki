@@ -1,4 +1,7 @@
-##Session
+This section introduces the most commonly used parts of the Alfresco client API
+
+##Connecting to Alfresco On Premise
+To do any work on Alfresco, you must first find your repository, and create a session with it.
 
 ####Creation
 Simple way to create an OnPremise Alfresco Session:
