@@ -22,6 +22,8 @@ or Maven:
 </dependency>
 ```
 
+On Gradle/Maven cases you need to add a new Maven Repository defined by the URL **https://artifacts.alfresco.com/nexus/content/groups/public/**
+
 ## Usage
 
 For usage instructions please see the [Usage](https://github.com/Alfresco/alfresco-android-sdk/wiki/Usage) wiki page.
