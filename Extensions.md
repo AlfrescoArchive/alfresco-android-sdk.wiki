@@ -25,6 +25,6 @@ CustomService service = serviceRegistry.getCustomService();
 ```
 
 ### More information
-[CustomServiceRegistry](https://github.com/alfresco/alfresco-android-sdk/blob/master/samples/alfresco-mobile-android-samples-extension/src/main/java/org/alfresco/mobile/android/extension/api/services/CustomServiceRegistry.java)
-[CustomServiceRegistryImpl](https://github.com/Alfresco/alfresco-android-sdk/blob/master/samples/alfresco-mobile-android-samples-extension/src/main/java/org/alfresco/mobile/android/extension/api/services/impl/CustomServiceRegistryImpl.java)
-[CustomRatingsServiceTest](https://github.com/Alfresco/alfresco-android-sdk/blob/master/tests/alfresco-mobile-android-unit-test-api/src/org/alfresco/mobile/android/test/api/extension/CustomRatingsServiceTest.java)
+* [CustomServiceRegistry](https://github.com/alfresco/alfresco-android-sdk/blob/master/samples/alfresco-mobile-android-samples-extension/src/main/java/org/alfresco/mobile/android/extension/api/services/CustomServiceRegistry.java)
+* [CustomServiceRegistryImpl](https://github.com/Alfresco/alfresco-android-sdk/blob/master/samples/alfresco-mobile-android-samples-extension/src/main/java/org/alfresco/mobile/android/extension/api/services/impl/CustomServiceRegistryImpl.java)
+* [CustomRatingsServiceTest](https://github.com/Alfresco/alfresco-android-sdk/blob/master/tests/alfresco-mobile-android-unit-test-api/src/org/alfresco/mobile/android/test/api/extension/CustomRatingsServiceTest.java)
