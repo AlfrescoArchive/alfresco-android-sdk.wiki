@@ -47,7 +47,7 @@ To integrate the SDK into your project you have to edit your **pom.xml** and add
 </dependency>
 ```
 
-## Build the SDK from Sources
+## Build the SDK source code
 
 #### Prerequisites
 * Java
