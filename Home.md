@@ -7,7 +7,7 @@ This SDK provides functionality to connect to both on-premise and Cloud-based se
 
 ## Where can I find it ?
 
-Download [the latest jar file][2] or [the latest Zip file with dependencies][1]  
+Download [the latest jar file][2] or [the latest Zip file][1] (client-api + dependencies)
 
 or grab via Gradle:
 ```groovy
