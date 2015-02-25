@@ -1,15 +1,14 @@
 This section introduces the most commonly used parts of the Alfresco client API
 
 ##Connecting to Alfresco On Premise
-To do any work on Alfresco, you must first find your repository, and create a session with it.
+To do any work on Alfresco, you must first find your Alfresco server, and create a session with it.
 
-####Creation
 Simple way to create an OnPremise Alfresco Session:
 ```java
 RepositorySession session = RepositorySession.connect("http://hostname:port/alfresco", "username", "password");
 ```
 
-Create an OnPremise Alfresco Session + define the cache folder:
+You can also also pass some settings during the creation. Below we define the cache folder associated where session can store some cache information.
 ```java
 HashMap<String, Serializable> settings = new HashMap<String, Serializable>(1);
 settings.put(AlfrescoSession.CACHE_FOLDER, "Custom/Path/In/My/Device/" );
@@ -17,7 +16,8 @@ RepositorySession session = RepositorySession.connect("http://hostname:port/alfr
 ```
 
 ####Retrieve Server information
-Log Server information:
+Now you have a session you can retrieve information from the repository.
+
 ```java
 RepositoryInfo repositoryInformation = session.getRepositoryInfo();
 Log.d('RepositoryInfo', repositoryInformation.getName());
@@ -31,6 +31,8 @@ Log.d('RepositoryInfo', repositoryInformation.getBuildNumber());
 ```
 
 ##Services
+One of the most important part of the session object is the ServiceRegistry which contains all services available with the repository. Regarding Alfresco Server version the ServiceRegistry object might support different services.
+
 ####Retrieve all services
 ```java
 ServiceRegistry serviceRegistry= session.getServiceRegistry();
@@ -47,8 +49,8 @@ RatingService  ratingService= serviceRegistry.getRatingService();
 WorkflowService workflowService= serviceRegistry.getWorkflowService();
 ```
 
-####Override ServiceRegistry
-Create an OnPremise Alfresco Session + define a custom ServiceRegistry :
+####Custom ServiceRegistry
+In some cases you will usefull to extend the ServiceRegistry to add your own custom services.
 
 ```java
 HashMap<String, Serializable> settings = new HashMap<String, Serializable>(1);
