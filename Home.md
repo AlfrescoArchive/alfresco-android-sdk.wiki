@@ -22,7 +22,10 @@ or Maven:
 </dependency>
 ```
 
-On Gradle/Maven cases you need to add a new Maven Repository defined by the URL **https://artifacts.alfresco.com/nexus/content/groups/public/**
+On Gradle/Maven cases you need to add a new Maven Repository defined by the URL 
+```
+https://artifacts.alfresco.com/nexus/content/groups/public/
+```
 
 ## Usage
 
