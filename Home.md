@@ -3,7 +3,7 @@
 ## What Is Alfresco Android SDK ?
 The Alfresco Android SDK includes a set of APIs and samples that allows developers to quickly build Alfresco-enabled applications. <br/>
 
-This SDK provides functionality to connect to both on-premise and Cloud-based servers. Alfresco servers of version 3.4.x and above are supported. 
+This SDK provides functionality to connect to both on-premise and Cloud-based servers. Alfresco servers of version 4.0.x and above are supported. 
 
 ## Where can I find it ?
 
