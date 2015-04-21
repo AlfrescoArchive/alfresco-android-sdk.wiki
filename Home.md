@@ -1,5 +1,3 @@
-**_NB : Alfresco Android SDK 1.4 has not been released yet and it's not available in our Maven Repository for the moment. You need to build it manually._**
-
 # Welcome to the Alfresco Android SDK
 
 ## What Is Alfresco Android SDK ?
