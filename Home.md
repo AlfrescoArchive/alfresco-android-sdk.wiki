@@ -11,14 +11,14 @@ Download [the latest jar file][2] or [the latest Zip file][1] (client-api + depe
 
 or grab via Gradle:
 ```groovy
-compile 'org.alfresco.mobile.android.sdk:alfresco-mobile-android-client-api:1.4.0'
+compile 'org.alfresco.mobile.android.sdk:alfresco-mobile-android-client-api:1.4.1'
 ```
 or Maven:
 ```xml
 <dependency>
   <groupId>org.alfresco.mobile.android.sdk</groupId>
   <artifactId>alfresco-mobile-android-client-api</artifactId>
-  <version>1.4.0</version>
+  <version>1.4.1</version>
 </dependency>
 ```
 
